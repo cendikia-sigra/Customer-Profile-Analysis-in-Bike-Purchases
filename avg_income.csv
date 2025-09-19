@@ -1,0 +1,5 @@
+gender,purchased_bike,count_purchased,avg_income
+Female,No,250,53440
+Male,No,269,56208
+Male,Yes,242,60124
+Female,Yes,239,55774

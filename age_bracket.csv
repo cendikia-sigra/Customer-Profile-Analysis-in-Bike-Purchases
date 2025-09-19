@@ -1,0 +1,7 @@
+age_bracket,purchased_bike,count_purchased,count_age_bracket
+"Middle Age",No,318,318
+Old,No,130,130
+"Middle Age",Yes,383,383
+Old,Yes,59,59
+Adolescent,Yes,39,39
+Adolescent,No,71,71

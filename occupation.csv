@@ -1,0 +1,11 @@
+occupation,count_occupation,purchased_bike,count_purchased
+"Skilled Manual",140,No,140
+Clerical,89,No,89
+Professional,126,No,126
+Professional,150,Yes,150
+Clerical,88,Yes,88
+Manual,64,No,64
+Management,73,Yes,73
+"Skilled Manual",115,Yes,115
+Manual,55,Yes,55
+Management,100,No,100

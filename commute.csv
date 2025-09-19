@@ -1,0 +1,11 @@
+commute_distance,purchased_bike,count_purchased
+"0-1 Miles",No,166
+"2-5 Miles",No,67
+"5-10 Miles",Yes,76
+"0-1 Miles",Yes,200
+"1-2 Miles",No,92
+"5-10 Miles",No,116
+"1-2 Miles",Yes,77
+"More than 10 Miles",No,78
+"2-5 Miles",Yes,95
+"More than 10 Miles",Yes,33
